@@ -1000,7 +1000,7 @@ INDEX_HTML = """
 
         function cleanModelLabel(name) {
             if (!name) return '-';
-            return name.replace(/\.onnx$/i, '');
+            return name.replace(/\\.onnx$/i, '');
         }
 
         // Navigasi Tab
